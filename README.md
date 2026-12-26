@@ -13,6 +13,10 @@
 
 [**Live demo**](https://gen-z-code.github.io/osint-tool/) · [Features](#features) · [Categories](#categories) · [Run locally](#run-locally) · [Contributing](#adding-a-tool)
 
+<br>
+
+<img src="docs/dashboard.png" alt="OSINT dashboard: search bar, category filters, quick target launcher and tool cards" width="900">
+
 </div>
 
 ## Overview
